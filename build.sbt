@@ -22,7 +22,7 @@ lazy val root = (project in file("."))
 //    javacOptions ++= Seq("-source", "11", "-target", "11"),
 
     libraryDependencies ++= Seq(
-      "org.apache.commons" %  "commons-lang3" % "3.0",
+      "org.apache.commons" %  "commons-lang3" % "3.22.0",
       "junit"              %  "junit"         % "4.11" % Test,
       "com.novocode"       %  "junit-interface" % "0.11" % Test exclude("junit", "junit-dep")
     ),
