@@ -11,7 +11,7 @@
 
   <properties>
     <jdk.version>11</jdk.version>
-    <apache.commons.version>3.0</apache.commons.version>
+    <apache.commons.version>3.22.0</apache.commons.version>
     <junit.version>4.11</junit.version>
   </properties>
 
